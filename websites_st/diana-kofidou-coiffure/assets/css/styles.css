@@ -1,0 +1,237 @@
+#Services .container h1 {
+  margin-bottom: 25px;
+}
+
+#Services h3 {
+}
+
+.services-dia-section h3 {
+  margin-top: 15px;
+}
+
+.contact-pad {
+  padding-top: 25px;
+  padding-bottom: 25px;
+  background-color: #212529;
+}
+
+.team-boxed {
+  padding-top: 50px;
+}
+
+.services-dia-section {
+  padding-top: 50px;
+}
+
+.photo-gallery {
+  padding-top: 50px;
+}
+
+.services-ek-h1 h1 {
+  padding-bottom: 50px;
+}
+
+.cont-h1 h1 {
+  color: white;
+}
+
+.conth1 h1 {
+}
+
+.services-dia-section h1 {
+  padding-bottom: 50px;
+}
+
+.contact-dia-sect h1 {
+  color: white;
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.contact-dia-sect {
+  background-color: #212529;
+  padding-top: 50px;
+  /*padding-bottom: 100px;*/
+  color: white;
+}
+
+.contact-dia-socialicon {
+  font-size: 32px;
+  display: inline-block;
+  color: white;
+  margin: 0 10px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid #c8ced7;
+  text-align: center;
+  border-radius: 50%;
+  line-height: 60px;
+  cursor: default;
+}
+
+.contact-dia-sect p {
+  color: rgb(200,200,200);
+}
+
+.copyright {
+  padding-top: 50px;
+  padding-bottom: 30px;
+}
+
+.copyp {
+  text-align: center;
+  font-size: 12px;
+}
+
+.contact-dia-sect hr {
+  border-color: rgb(50,50,50);
+}
+
+.contact-dia-sect .table {
+  font-style: normal;
+  width: 250px;
+  margin: auto;
+}
+
+@media (min-width: 768px) {
+  .contact-dia-sect .table {
+    color: white;
+    font-style: normal;
+    width: 100%;
+    margin: 0;
+  }
+}
+
+.contact-dia-sect td {
+  color: rgb(200,200,200);
+}
+
+.contact-dia-sect .table td, .table th {
+  border-style: none;
+  padding: 2px;
+}
+
+.contact-dia-sect .socialb {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  text-align: center;
+}
+
+@media (min-width: 992px) {
+  .contact-dia-sect .socialb {
+    padding-top: 15px;
+    padding-bottom: 15px;
+    /*text-align: left;*/
+  }
+}
+
+.contact-dia-socialicon:hover {
+  color: rgb(0,0,0);
+  border: 0px solid rgb(200,200,200);
+  background-color: rgb(200,200,200);
+  cursor: pointer;
+}
+
+.copyright a {
+  color: rgb(200,200,200);
+  cursor: default;
+}
+
+.copyright a:hover {
+  color: rgb(116,213,255);
+  text-decoration: initial;
+  cursor: pointer;
+}
+
+.services-dia-section img {
+  width: 64px;
+  height: auto;
+}
+
+.gallery-heading-info {
+  text-align: center;
+  padding-top: 5px;
+  padding-bottom: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+@media (min-width: 992px) {
+  h1 {
+    font-size: 3.3rem;
+  }
+}
+
+.team-boxed .title {
+  margin-bottom: 5px;
+}
+
+.team-boxed .box {
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  .team-boxed .box {
+    height: 355px;
+  }
+}
+
+.store-dia-sector .item {
+  padding-bottom: 30px;
+}
+
+.store-dia-sector {
+  padding-top: 50px;
+}
+
+.store-dia-sector h1 {
+  padding-bottom: 50px;
+  text-align: center;
+}
+
+.store-dia-sector .itemd {
+  padding-bottom: 30px;
+}
+
+@media (min-width: 992px) {
+  .store-dia-sector .itemd {
+    padding-bottom: 0px;
+  }
+}
+
+.fa.fa-map-marker.iconmap {
+  padding: 0px 5px 15px 5px;
+  font-size: 32px;
+  /*text-align: center;*/
+}
+
+.email-l p:hover {
+  color: rgb(160,190,220);
+}
+
+.email-l:hover {
+  text-decoration: none;
+}
+
+.email-l {
+  text-decoration: none;
+}
+
+.contact-dia-sect .col-12.col-md-6.col-lg-4.col-xl-4 {
+  text-align: center;
+  padding: 0px 0px 30px 0px;
+}
+
+@media (min-width: 768px) {
+  .contact-dia-sect .col-12.col-md-6.col-lg-4.col-xl-4 {
+    text-align: left;
+    padding: 0px 0px 0px 0px;
+  }
+}
+
+.services-dia-section .col-md-6.col-lg-4.text-center.item {
+  padding: 0px 30px 30px 30px;
+}
+
